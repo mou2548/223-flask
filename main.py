@@ -20,4 +20,4 @@ news_items = {
 def index():
     name = 'Pati'
     time = datetime.now()
-    return render_template('index.html',name=name,time=time) # news_items=news_times.valeus())
+    return render_template('index.html',name=name, time=time, news_items=news_items.values())
