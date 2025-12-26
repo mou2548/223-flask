@@ -1,0 +1,10 @@
+h1 {
+  background: rgb(228, 128, 255);
+  padding: 20px;
+}
+
+li {
+  background-color: rgb(12, 165, 197);
+  border: 1px solid black;
+  margin-bottom: 5px;
+}
